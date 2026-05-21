@@ -1,0 +1,10 @@
+PROMPT utilizado para la creación del aplicativo:
+
+"Actúa como un experto en Python y Streamlit. Diseña un panel predictivo profesional para el reconocimiento de actividades humanas (HAR). Quiero usar el dataset de  "https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones".
+La app debe:
+1. Cargar el modelo 'modelos/random_forest_har.pkl' y el diccionario 'idx_to_activity.pkl' usando joblib.
+2. Permitir que el usuario ingrese mediante 6 campos numéricos (inputs) los valores de aceleración (Aceleración X, Y, Z y sus desviaciones estándar).
+3. Al presionar el botón 'Predecir', debe mostrar la actividad predicha de forma clara.
+4. Incluir obligatoriamente en la barra lateral (sidebar) los datos: Franco Sebastián Olaya Gonzaga, Código ISIL: 73244460.
+5. Incluir un enlace redireccionable al cuaderno de Google Colab en modo lectura."
+
